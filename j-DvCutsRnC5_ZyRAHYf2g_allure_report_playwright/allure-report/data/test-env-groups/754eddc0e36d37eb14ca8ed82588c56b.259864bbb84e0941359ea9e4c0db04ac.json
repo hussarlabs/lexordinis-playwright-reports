@@ -1,0 +1,1 @@
+{"id":"754eddc0e36d37eb14ca8ed82588c56b.259864bbb84e0941359ea9e4c0db04ac","fullName":".features-gen/api/features/api/clients/details/get-client.feature.spec.js › Client details retrieval › Fetching an unknown client id returns not_found","name":"Fetching an unknown client id returns not_found","status":"passed","testResultsByEnv":{"default":"fbefb7b5f9a0a34bfdff7a5e8bf633f1"}}
