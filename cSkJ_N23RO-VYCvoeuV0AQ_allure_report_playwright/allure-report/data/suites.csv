@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","441","authenticate lawyer","auth","2026-12-10","passed","2026-12-10","","support/auth/setup.ts","",""
+"","1260","A reauthenticated disposable local account starts Microsoft Entra linking without contacting Microsoft","api","2026-12-10","passed","2026-12-10","Account sign-in methods API",".features-gen/api/features/api/account/sign-in-methods/manage-sign-in-methods.feature.spec.js","",""
+"","999","authenticate firmAdmin","auth","2026-12-10","passed","2026-12-10","","support/auth/setup.ts","",""
