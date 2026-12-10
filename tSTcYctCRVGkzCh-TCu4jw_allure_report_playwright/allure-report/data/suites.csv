@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","458","authenticate lawyer","auth","2026-12-10","passed","2026-12-10","","support/auth/setup.ts","",""
+"","2272","Listing a client folder and moving a client document into an open matter folder conforms to OpenAPI","api","2026-12-10","failed","2026-12-10","Documents folder listing and move API contract",".features-gen/api/features/api/documents/folders/move-document.feature.spec.js","",""
+"","1093","authenticate firmAdmin","auth","2026-12-10","passed","2026-12-10","","support/auth/setup.ts","",""
