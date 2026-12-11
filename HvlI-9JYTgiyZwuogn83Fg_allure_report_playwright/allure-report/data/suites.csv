@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1009","authenticate firmAdmin","auth","2026-12-11","passed","2026-12-11","","support/auth/setup.ts","",""
+"","449","authenticate lawyer","auth","2026-12-11","passed","2026-12-11","","support/auth/setup.ts","",""
+"","2866","A meeting edited from the day dialog is updated in the month cell and the agenda","ui","2026-12-11","passed","2026-12-11","Editing a meeting from the calendar month grid",".features-gen/ui/features/ui/calendar/items/month-day-meeting-edit.feature.spec.js","",""
