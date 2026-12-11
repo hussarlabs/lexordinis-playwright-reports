@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1028","authenticate firmAdmin","auth","2026-12-11","passed","2026-12-11","","support/auth/setup.ts","",""
+"","447","authenticate lawyer","auth","2026-12-11","passed","2026-12-11","","support/auth/setup.ts","",""
+"","3897","One failed file is retried while the other uploads","ui","2026-12-11","passed","2026-12-11","One failed upload part does not fail the batch",".features-gen/ui/features/ui/documents/uploads/upload-partial-failure.feature.spec.js","",""
